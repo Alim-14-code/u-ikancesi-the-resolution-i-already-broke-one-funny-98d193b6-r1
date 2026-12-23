@@ -18,3 +18,13 @@ Output is written to `/output/entry.txt` by default, or to `$MAKEFUN_OUTPUT_DIR/
 OUTPUT=/tmp/entry.txt python3 main.py
 cat /tmp/entry.txt
 ```
+
+## Why this line
+
+The irony is the point: researching "sleep hygiene" on a glowing screen at 2 a.m. is the exact opposite of the resolution "no screens before bed." The line confesses the failure by describing the very act that broke it — and the sunrise bookmark is the punchline, proof you were still scrolling when the day began.
+
+## Constraints
+
+- One line of output
+- At most 160 characters
+- Pure Python standard library (no external dependencies)
